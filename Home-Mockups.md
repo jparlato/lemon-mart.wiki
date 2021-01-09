@@ -1,1 +1,3 @@
-Welcome to the lemon-mart wiki!
+Anonymous Access
+
+how do I paste an image here?
